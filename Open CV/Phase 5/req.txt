@@ -1,0 +1,5 @@
+Gaussian blur, 
+Median blur, 
+Sharpening filters, 
+Smoothing noisy images, 
+Enhancing image clarity

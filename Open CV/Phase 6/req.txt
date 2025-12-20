@@ -1,0 +1,4 @@
+Canny edge detection, 
+Binary & adaptive thresholding, 
+Bitwise operations (AND, OR, NOT), 
+Extracting outlines from images

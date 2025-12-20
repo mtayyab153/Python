@@ -1,0 +1,3 @@
+Resizing & scaling images, 
+Cropping using slicing, 
+Rotating and flipping images

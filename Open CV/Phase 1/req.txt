@@ -1,0 +1,5 @@
+Installing OpenCV (cv2), 
+Reading & displaying images, 
+Saving images, 
+Image dimensions & channels, 
+Grayscale conversion
